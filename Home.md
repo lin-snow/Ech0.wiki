@@ -71,18 +71,6 @@ docker image prune -f
 
 ---
 
-# 🦖 未来目标
-
-- [x] 使用裸Vue3重写整个前端
-- [x] 修复一个安全性的问题
-- [x] 重构后端，使其更加优雅高效
-- [x] 解决跨平台问题
-- [x] 使用Figma重新设计Logo
-- [ ] 优化各项画面细节 && 增加更多实用功能
-- [ ] 性能优化 && 美化界面
-
----
-
 # ❓ 常见问题
 
 1. **Ech0是什么？**  
@@ -121,12 +109,6 @@ docker image prune -f
 
 若程序出现bug可在[issue](https://github.com/lin-snow/Ech0/issues)里进行反馈，对于新增或改进功能需求可在[discussion](https://github.com/lin-snow/Ech0/discussions)中进行讨论  
 
----
-
-# 🪅 项目架构
-
-![技术架构图](./docs/imgs/Ech0技术架构图.svg)
-> by ExcaliDraw
 ---
 
 # 🛠️ 开发
